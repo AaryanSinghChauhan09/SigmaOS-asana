@@ -1,6 +1,6 @@
 ---
 name: sigmaos-asana-maintenance
-description: Maintain SigmaOS-asana (system): SigmaOS integration for Asana tasks: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-asana (system): SigmaOS integration for Asana tasks: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-asana Maintenance & Parity Skill
