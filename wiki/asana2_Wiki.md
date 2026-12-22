@@ -4,7 +4,7 @@ SigmaOS integration for Asana tasks: package management, config deployment, and 
 
 ## Component contract
 
-- **Provides:** app-manager:asana
+- **Provides:** `app-manager:asana`
 - **Maturity:** Implemented
 - **Language:** shell
 
