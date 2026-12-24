@@ -1,10 +1,10 @@
 # SigmaOS-asana
 
-SigmaOS integration for Asana tasks: package management, config deployment, and CLI helpers.
+Integration for Asana tasks: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-asana` — SigmaOS integration for Asana tasks: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-asana` — Integration for Asana tasks: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

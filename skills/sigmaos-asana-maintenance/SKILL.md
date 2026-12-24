@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-asana` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-asana` |
 | **Kebab** | `asana` |
-| **Description** | SigmaOS integration for Asana tasks: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Asana tasks: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
